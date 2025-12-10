@@ -1,6 +1,6 @@
 ### Hi there, I'm Orhan 👋
 
-**Senior Full Stack Engineer | Architecting Scalable SaaS Solutions**
+**Full Stack Engineer | Architecting Scalable SaaS Solutions**
 
 I specialize in building high-performance web applications using **Next.js**, **React**, and **Laravel**. I focus on writing clean, maintainable code and bridging the gap between complex backend logic and seamless frontend experiences.
 
